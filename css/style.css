@@ -634,3 +634,8 @@ main > section:not([class]) { padding: clamp(4rem, 8vw, 7rem) 0; background: var
 .review figcaption strong{font-weight:500;color:var(--black)}
 @media (max-width:980px){.reviews{columns:2}}
 @media (max-width:640px){.reviews{columns:1}.reviews-score{margin-top:-1rem}}
+
+/* Projects hub: show each photo in its own shape instead of cropping to 4:5 */
+.pod-grid.natural{align-items:start}
+.pod-grid.natural .pod-card .media{aspect-ratio:auto}
+.pod-grid.natural .pod-card .media img{height:auto;display:block}

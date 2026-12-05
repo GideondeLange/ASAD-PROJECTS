@@ -38,7 +38,7 @@ export default defineConfig({
         proj_hub: resolve(__dirname, 'our-projects.html'),
         how_it_works: resolve(__dirname, 'how-it-works.html'),
         proj_plett: resolve(__dirname, 'plettenberg-bay-project.html'),
-        proj_ent: resolve(__dirname, 'backyard-entertainment-pod-build.html'),
+        proj_ent: resolve(__dirname, 'entertainment-pod-build.html'),
         gallery:   resolve(__dirname, 'gallery.html'),
         contact:   resolve(__dirname, 'contact.html'),
         blog:      resolve(__dirname, 'blog/index.html'),

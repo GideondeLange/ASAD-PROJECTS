@@ -67,11 +67,11 @@ export const PODS = [
     alt: 'Airbnb Guest Suite Pod render',
   },
   {
-    slug: 'entertainment-pod', name: 'Backyard Entertainment Pod', category: 'backyard', label: 'Backyard Range',
+    slug: 'entertainment-pod', name: 'Entertainment Pod', category: 'backyard', label: 'Backyard Range',
     size: 17, price: 275000, tags: ['Full electrical'],
     facts: ['Kitchenette units available · Custom sizes'],
     summary: 'A pod for the braai, the bar and the weekend.',
-    alt: 'Backyard Entertainment Pod render',
+    alt: 'Entertainment Pod render',
   },
   {
     slug: 'office-storage-pod', name: 'Backyard Office / Storage Pod', category: 'backyard', label: 'Backyard Range',
