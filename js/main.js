@@ -140,6 +140,12 @@
       if (typeof fbq === 'function') fbq('track', 'Contact');
       return;
     }
+    const phoneLink = e.target.closest('a[href^="tel:"]');
+    if (phoneLink) {
+      if (typeof gtag === 'function') gtag('event', 'contact_phone', { link_url: phoneLink.getAttribute('href') });
+      if (typeof fbq === 'function') fbq('track', 'Contact');
+      return;
+    }
     const enquireLink = e.target.closest('[data-enquire]');
     if (enquireLink) {
       if (typeof gtag === 'function') gtag('event', 'enquire_click', { pod_name: enquireLink.dataset.enquire });

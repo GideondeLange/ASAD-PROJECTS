@@ -53,7 +53,7 @@ async function podCard(p, { feature = false, delay = 0 } = {}) {
 
 /* ───────────────────────────── HOME ───────────────────────────── */
 async function home() {
-  const featured = ['2-bedroom', '1-bedroom-living-unit', 'pod-5', 'pod-4', 'pod-6', 'entertainment-pod'].map((s) => PODS.find((p) => p.slug === s));
+  const featured = ['2-bedroom', '1-bedroom-living-unit', 'a-frame-cabin-pod', 'off-grid-cabin-pod', 'airbnb-guest-suite-pod', 'entertainment-pod'].map((s) => PODS.find((p) => p.slug === s));
   const cards = (await Promise.all(featured.map((p, i) => podCard(p, { delay: i % 3 })))).join('');
   const schema = [{
     '@context': 'https://schema.org',

@@ -43,7 +43,7 @@ RewriteRule ^bespoke-steelwork-custom-glazed-steelwork-contruction-and-renovatio
 # 0.6. Bidwell -> ASAD rebrand: /bidwell was live and indexed under that
 #      name; redirect it and its sub-pages to the new /asad-pods URLs so
 #      the existing ranking signal transfers instead of 404ing.
-RewriteRule ^bidwell/pod-1/?$ /asad-pods/pod-1 [R=301,L]
+RewriteRule ^bidwell/pod-1/?$ /asad-pods/elevated-off-grid-pod [R=301,L]
 RewriteRule ^bidwell/pod-3/?$ /asad-pods/pod-3 [R=301,L]
 RewriteRule ^bidwell/entertainment-pod/?$ /asad-pods/entertainment-pod [R=301,L]
 RewriteRule ^bidwell/?$ /asad-pods [R=301,L]
@@ -53,6 +53,14 @@ RewriteRule ^bidwell/?$ /asad-pods [R=301,L]
 #       closest live page so indexed URLs keep their ranking signal.
 RewriteRule ^projects/?$ /gallery [R=301,L]
 RewriteRule ^asad-pods/pod-3/?$ /asad-pods [R=301,L]
+
+# 0.655. Numbered pod addresses renamed to descriptive ones (Dec 2026). The old
+#        address, with or without .html, redirects permanently to the new one.
+RewriteRule ^asad-pods/pod-1(\.html)?/?$ /asad-pods/elevated-off-grid-pod [R=301,L]
+RewriteRule ^asad-pods/pod-2(\.html)?/?$ /asad-pods/garden-cottage [R=301,L]
+RewriteRule ^asad-pods/pod-4(\.html)?/?$ /asad-pods/off-grid-cabin-pod [R=301,L]
+RewriteRule ^asad-pods/pod-5(\.html)?/?$ /asad-pods/a-frame-cabin-pod [R=301,L]
+RewriteRule ^asad-pods/pod-6(\.html)?/?$ /asad-pods/airbnb-guest-suite-pod [R=301,L]
 
 # 0.66. The 75 m2 2 Bedroom Living Unit was retired: send its page and its old
 #       brochure link to the closest live pages.

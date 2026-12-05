@@ -37,31 +37,31 @@ export const PODS = [
     note: 'Renders are for illustration purposes only. Actual designs are available on quotation.',
   },
   {
-    slug: 'pod-1', name: 'Elevated Steel Off-Grid Pod', category: 'compact', label: 'Compact Pods · Pod 1',
+    slug: 'elevated-off-grid-pod', name: 'Elevated Steel Off-Grid Pod', category: 'compact', label: 'Compact Pods · Pod 1',
     size: 17, price: 365000, tags: FULL, spec: SPEC,
     summary: 'A compact pod lifted off the ground on steel legs, made for off-grid sites.',
     alt: 'Elevated Steel Off-Grid Pod on a rocky site',
   },
   {
-    slug: 'pod-2', name: 'Garden Cottage Living Unit', category: 'compact', label: 'Compact Pods · Pod 2',
+    slug: 'garden-cottage', name: 'Garden Cottage Living Unit', category: 'compact', label: 'Compact Pods · Pod 2',
     size: 25, price: 325000, tags: FULL, spec: SPEC,
     summary: 'A small cottage for the garden: guest room, studio or a first home.',
     alt: 'Garden Cottage Living Unit render',
   },
   {
-    slug: 'pod-4', name: 'Off-Grid Cabin Pod', category: 'compact', label: 'Compact Pods · Pod 4',
+    slug: 'off-grid-cabin-pod', name: 'Off-Grid Cabin Pod', category: 'compact', label: 'Compact Pods · Pod 4',
     size: 24, price: 352000, tags: FULL, spec: SPEC,
     summary: 'A self-contained cabin for remote land, retreats and lodges.',
     alt: 'Off-Grid Cabin Pod render',
   },
   {
-    slug: 'pod-5', name: 'A-Frame Cabin Pod', category: 'compact', label: 'Compact Pods · Pod 5',
+    slug: 'a-frame-cabin-pod', name: 'A-Frame Cabin Pod', category: 'compact', label: 'Compact Pods · Pod 5',
     size: 17, price: 410000, tags: FULL, spec: SPEC,
     summary: 'The classic A-frame cabin, finished in warm timber with a glazed front.',
     alt: 'A-Frame Cabin Pod on a rocky hillside',
   },
   {
-    slug: 'pod-6', name: 'Airbnb Guest Suite Pod', category: 'compact', label: 'Compact Pods · Pod 6',
+    slug: 'airbnb-guest-suite-pod', name: 'Airbnb Guest Suite Pod', category: 'compact', label: 'Compact Pods · Pod 6',
     size: 24, price: 362000, tags: FULL, spec: SPEC,
     summary: 'A guest suite designed to earn: a strong investment pod for short stays.',
     alt: 'Airbnb Guest Suite Pod render',
@@ -104,9 +104,11 @@ export const PODS = [
 ];
 
 PODS.forEach((p, i) => {
-  p.image = `/images/pods/${p.slug}.jpg`;
-  p.hasPlan = ['2-bedroom', '2-bedroom-living-unit', '3-bedroom', 'pod-1', 'pod-2', '1-bedroom-living-unit', 'pod-4', 'pod-5', 'pod-6'].includes(p.slug);
-  p.plan = p.hasPlan ? `/images/pods/${p.slug}-plan.png` : null;
+  // image files keep their original names (pod-1.jpg ...) after the address rename
+  const imgKey = Object.entries({ 'pod-1': 'elevated-off-grid-pod', 'pod-2': 'garden-cottage', 'pod-4': 'off-grid-cabin-pod', 'pod-5': 'a-frame-cabin-pod', 'pod-6': 'airbnb-guest-suite-pod' }).find(([, v]) => v === p.slug)?.[0] || p.slug;
+  p.image = `/images/pods/${imgKey}.jpg`;
+  p.hasPlan = ['2-bedroom', '2-bedroom-living-unit', '3-bedroom', 'pod-1', 'pod-2', '1-bedroom-living-unit', 'pod-4', 'pod-5', 'pod-6'].includes(imgKey);
+  p.plan = p.hasPlan ? `/images/pods/${imgKey}-plan.png` : null;
   p.index = i;
 });
 

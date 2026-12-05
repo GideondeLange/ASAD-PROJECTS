@@ -14,7 +14,7 @@ const os = require('os')
 const { execFileSync } = require('child_process')
 
 const ROOT = path.resolve(__dirname, '..')
-const PODS = ['pod-1', 'pod-2', 'pod-4', 'pod-5', 'pod-6', 'entertainment-pod', 'office-storage-pod', 'guard-house', 'coffee-shop-pod', 'roof-top-pod']
+const PODS = ['elevated-off-grid-pod', 'garden-cottage', 'off-grid-cabin-pod', 'a-frame-cabin-pod', 'airbnb-guest-suite-pod', 'entertainment-pod', 'office-storage-pod', 'guard-house', 'coffee-shop-pod', 'roof-top-pod']
 const CHROME = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe'].find(fs.existsSync)
 const OUT_HTML = path.join(os.tmpdir(), 'asad-sheets')
 fs.mkdirSync(OUT_HTML, { recursive: true })
