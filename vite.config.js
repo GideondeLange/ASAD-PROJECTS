@@ -36,6 +36,7 @@ export default defineConfig({
         use_staff_accommodation_site_offices: resolve(__dirname, 'staff-accommodation-site-offices.html'),
         use_steel_pergolas_east_rand: resolve(__dirname, 'steel-pergolas-east-rand.html'),
         proj_hub: resolve(__dirname, 'our-projects.html'),
+        how_it_works: resolve(__dirname, 'how-it-works.html'),
         proj_plett: resolve(__dirname, 'plettenberg-bay-project.html'),
         proj_ent: resolve(__dirname, 'backyard-entertainment-pod-build.html'),
         gallery:   resolve(__dirname, 'gallery.html'),
