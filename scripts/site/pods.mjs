@@ -96,7 +96,7 @@ export const PODS = [
   },
   {
     slug: 'roof-top-pod', name: 'Roof Top Pod', category: 'specialty', label: 'Specialty Builds',
-    size: 36, price: 504000, tags: FULL,
+    size: 60, price: 504000, tags: FULL,
     facts: ['Custom design and sizes available'],
     summary: 'A pod built for a rooftop, with a concrete roof and a clear view.',
     alt: 'Roof Top Pod render',
